@@ -263,10 +263,10 @@
   {
     "name": "colorful-mode",
     "summary": "Preview any color in your buffer in real time",
-    "version": "1.2.6.0.20261126.10",
+    "version": "1.2.6.0.20261129.12",
     "url": "https://github.com/DevelopmentCool2449/colorful-mode",
     "source": "github",
-    "commit": "2f42b8fdfb94f052162a7c5496089077e0e8da1e",
+    "commit": "e79d3306ae1bb80036f7f040dcbc721c76159061",
     "tree": "https://github.com/DevelopmentCool2449/colorful-mode"
   },
   {
