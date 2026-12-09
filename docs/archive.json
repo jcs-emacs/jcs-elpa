@@ -488,10 +488,10 @@
   {
     "name": "copilot",
     "summary": "An Emacs plugin for GitHub Copilot",
-    "version": "0.10.0",
+    "version": "0.10.1",
     "url": "https://github.com/copilot-emacs/copilot.el",
     "source": "github",
-    "commit": "56c043ae5078c4f8e13538c45f2a4227c9c1eb00",
+    "commit": "c6ba0b8d981bf785d79ef717a663f0e3060a176d",
     "tree": "https://github.com/copilot-emacs/copilot.el"
   },
   {
@@ -1748,10 +1748,10 @@
   {
     "name": "package-build",
     "summary": "Curate an Emacs Lisp package archive",
-    "version": "5.1.1",
+    "version": "5.1.1.0.20261208.1",
     "url": "https://github.com/melpa/package-build",
     "source": "github",
-    "commit": "a929f89d006e0c3dbe68c21f9dae2076ce1071bc",
+    "commit": "238bfe6745e71d67ec6700cdbd5defb429719c2e",
     "tree": "https://github.com/melpa/package-build"
   },
   {
