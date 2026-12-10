@@ -488,10 +488,10 @@
   {
     "name": "copilot",
     "summary": "An Emacs plugin for GitHub Copilot",
-    "version": "0.10.1",
+    "version": "0.10.2",
     "url": "https://github.com/copilot-emacs/copilot.el",
     "source": "github",
-    "commit": "c6ba0b8d981bf785d79ef717a663f0e3060a176d",
+    "commit": "c79fe296c9f7f4e454c3f114076e054c6a5884bb",
     "tree": "https://github.com/copilot-emacs/copilot.el"
   },
   {
