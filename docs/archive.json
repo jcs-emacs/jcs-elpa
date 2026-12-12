@@ -101,10 +101,10 @@
   {
     "name": "breadcrumb",
     "summary": "Project and imenu-based breadcrumb paths",
-    "version": "1.1.0.0.20261127.4",
+    "version": "1.1.0.0.20261212.5",
     "url": "https://github.com/joaotavora/breadcrumb",
     "source": "github",
-    "commit": "194f206ee956203a72d5992ee072d4d131fc76ba",
+    "commit": "8218b4029dcc731c2878acadf759f448a4c5ef73",
     "tree": "https://github.com/joaotavora/breadcrumb"
   },
   {
@@ -488,10 +488,10 @@
   {
     "name": "copilot",
     "summary": "An Emacs plugin for GitHub Copilot",
-    "version": "0.10.2.0.20261211.3",
+    "version": "0.10.2.0.20261212.7",
     "url": "https://github.com/copilot-emacs/copilot.el",
     "source": "github",
-    "commit": "88fa69cf3707d7f30dd7dadf39f77ddc09f4c33a",
+    "commit": "f00b00e03908b194997b5a840d841810e29da56d",
     "tree": "https://github.com/copilot-emacs/copilot.el"
   },
   {
