@@ -1,11 +1,11 @@
 (copilot
- . [(0 10 2)
+ . [(0 10 2 0 20261211 3)
     ((emacs (27 2)) (editorconfig (0 8 2)) (jsonrpc (1 0 14))
      (compat (30)) (track-changes (1 4)))
     "An Emacs plugin for GitHub Copilot" tar
     ((:url . "https://github.com/copilot-emacs/copilot.el")
-     (:commit . "c79fe296c9f7f4e454c3f114076e054c6a5884bb")
-     (:revdesc . "c79fe296c9f7") (:keywords "convenience" "copilot")
+     (:commit . "88fa69cf3707d7f30dd7dadf39f77ddc09f4c33a")
+     (:revdesc . "88fa69cf3707") (:keywords "convenience" "copilot")
      (:authors ("zerol" . "z@zerol.me"))
      (:maintainers ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
      (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev"))])
