@@ -1388,10 +1388,10 @@
   {
     "name": "llm",
     "summary": "Interface to pluggable llm backends",
-    "version": "0.34.2.0.20261212.1",
+    "version": "0.34.2.0.20261213.2",
     "url": "https://github.com/ahyatt/llm",
     "source": "github",
-    "commit": "f4bce7351560bef83a9ec6ed7bd20683833781b0",
+    "commit": "9cf5e9fae35e7f919c255243121a7707f06bab00",
     "tree": "https://github.com/ahyatt/llm"
   },
   {
