@@ -1748,10 +1748,10 @@
   {
     "name": "package-build",
     "summary": "Curate an Emacs Lisp package archive",
-    "version": "5.1.1.0.20261208.1",
+    "version": "5.1.1.0.20261215.2",
     "url": "https://github.com/melpa/package-build",
     "source": "github",
-    "commit": "238bfe6745e71d67ec6700cdbd5defb429719c2e",
+    "commit": "ee618eb45d1b308bbb7f7ce99e575b00f8867f64",
     "tree": "https://github.com/melpa/package-build"
   },
   {
