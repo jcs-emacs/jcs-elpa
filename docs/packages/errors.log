@@ -394,4 +394,8 @@
 =======
 2026-12-18T23:23:58+0000  e-unit                     Command ‘git clone https\://codeberg.org/Trevoke/e-unit.el /home/runner/work/jcs-elpa/jcs-elpa/.github-elpa-working/e-unit/’ exited with non-zero exit-code: 128
 >>>>>>> Stashed changes
+<<<<<<< Updated upstream
 2026-12-24T05:50:57+0000  tree-sitter-indent         Command ‘git clone https\://codeberg.org/FelipeLema/tree-sitter-indent.el /home/runner/work/jcs-elpa/jcs-elpa/.github-elpa-working/tree-sitter-indent/’ exited with non-zero exit-code: 128
+=======
+2026-12-24T05:50:51+0000  e-unit                     Command ‘git clone https\://codeberg.org/Trevoke/e-unit.el /home/runner/work/jcs-elpa/jcs-elpa/.github-elpa-working/e-unit/’ exited with non-zero exit-code: 128
+>>>>>>> Stashed changes
