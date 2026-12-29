@@ -1,11 +1,11 @@
 (llm
- . [(0 34 2 0 20261228 4)
+ . [(0 35 0)
     ((emacs (28 1)) (plz (0 8)) (plz-event-source (0 1 1))
      (plz-media-type (0 2 1)) (compat (29 1)))
     "Interface to pluggable llm backends" tar
     ((:url . "https://github.com/ahyatt/llm")
-     (:commit . "92f0620175ce00bb96299af7cdb17ab15d15f395")
-     (:revdesc . "92f0620175ce")
+     (:commit . "034684ba74e68e959aae97aebf0602872d46ce73")
+     (:revdesc . "034684ba74e6")
      (:authors ("Andrew Hyatt" . "ahyatt@gmail.com"))
      (:maintainers ("Andrew Hyatt" . "ahyatt@gmail.com"))
      (:maintainer "Andrew Hyatt" . "ahyatt@gmail.com"))])
